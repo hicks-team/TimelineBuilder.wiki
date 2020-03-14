@@ -7,3 +7,4 @@ Welcome to the TimelineBuilder wiki!
 * Frontend consisting of React, Bulma
 * A useful build/continuos deployment pipeline, ie Jenkins.
 * Possible use of Docker.
+* Project should make significant use of application testing.
