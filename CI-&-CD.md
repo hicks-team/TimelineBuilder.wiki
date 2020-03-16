@@ -1,10 +1,20 @@
 ## Integration
 
-github actions
+Github actions can run gradle build
 
 ## Delivery
 
+### Docker Image
+
 Can deploy to docker. Jib can make it easy to build a docker image and publish it to dockerhub.
+
+Pull and run image:
+
+`docker pull <appname>`
+
+`docker run -p 8080:8080 <appname>`
+
+### Auto Update Docker Container
 
 Can also go a step further and use one of these to automatically poll dockerhub for newer versions of the image, grab it, and restart the container with the new version.
 
