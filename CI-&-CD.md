@@ -14,7 +14,7 @@ https://github.com/containrrr/watchtower/
 
 run it: 
 
-`docker run -d --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower`
+`docker run -d --name watchtower -v //var/run/docker.sock:/var/run/docker.sock containrrr/watchtower`
 
 or
 
@@ -22,4 +22,4 @@ https://github.com/pyouroboros/ouroboros
 
 run it:
 
-`docker run -d --name ouroboros -v /var/run/docker.sock:/var/run/docker.sock pyouroboros/ouroboros`
+`docker run -d --name ouroboros -v //var/run/docker.sock:/var/run/docker.sock pyouroboros/ouroboros`
